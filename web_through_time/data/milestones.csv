@@ -1,0 +1,14 @@
+dataset,year,title,description,is_historical_event
+Global,1991,First website goes online,Tim Berners-Lee's CERN site,True
+Global,1994,W3C founded,Standards body created,True
+Global,1998,Google launches,Search minimalism era begins,True
+Global,2004,Facebook launches,Social web paradigm,True
+Global,2007,iPhone released,Mobile web becomes mainstream,True
+Global,2010,'Responsive web design' coined,Ethan Marcotte's article,True
+Global,2020,Flash end-of-life (Dec 2020),Plugin era closes,True
+Mongolia,1996,First internet gateway (DataCom),First ISP in Mongolia,True
+Mongolia,2003,ICTA established,ICT regulator/agency,True
+Mongolia,2005,E-Mongolia National Programme,Policy milestone,True
+Mongolia,2012,ICT Vision 2021,Policy milestone,True
+Mongolia,2016,4G rollout begins,Mobile-first transition,True
+Mongolia,2020,E-Mongolia single portal,Digital government,True
